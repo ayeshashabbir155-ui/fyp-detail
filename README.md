@@ -1,1 +1,1 @@
-# fyp-detai
+# fyp-detail
